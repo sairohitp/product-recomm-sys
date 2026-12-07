@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/product-recomm-sys",
+  "branch": "main",
+  "title": "Product Recommendation System",
+  "description": "Flask web app that recommends products from user ratings using cosine similarity with pandas and scikit-learn.",
+  "accent": "#1c64f2",
+  "app": null
+}
